@@ -1,0 +1,4 @@
+node_modules
+dist
+test/entry.bundle.mjs
+.DS_Store
